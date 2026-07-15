@@ -1,0 +1,1 @@
+# HexagonCraft-bot-policy
